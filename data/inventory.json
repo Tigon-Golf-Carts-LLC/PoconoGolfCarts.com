@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T03:28:08.240Z",
+  "generatedAt": "2026-12-04T04:59:33.573Z",
   "source": "https://api.tigondms.com/wp-website",
-  "totalActive": 580,
-  "totalFetched": 580,
+  "totalActive": 585,
+  "totalFetched": 585,
   "statusCounts": {
-    "retail": 580
+    "retail": 585
   },
   "storeActiveCounts": {
-    "T1 Tigon Hatfield": 354,
+    "T1 Tigon Hatfield": 359,
     "T3 Tigon Long Pond": 126,
     "T5 Tigon Scranton": 100
   },
@@ -230,11 +230,13 @@
     }
   ],
   "slugMap": {
+    "6b11988fd05cff38b235309b": "club-car-other-green-hatfield-pennsylvania-usa",
+    "6b0f2963ffda3ca13642e421": "club-car-precedent-beige-hatfield-pennsylvania-usa",
     "6b0ef880ffda3ca1363d6f10": "aries-classic-4-c4-battleship-gray-hatfield-pennsylvania-usa",
     "6b0edd56ffda3ca1363198b3": "aries-classic-4-c4-shadow-black-hatfield-pennsylvania-usa",
     "6b0eccc7ffda3ca13629fc48": "club-car-tempo-beige-hatfield-pennsylvania-usa",
     "6b0ebaf4ffda3ca13629b0f8": "club-car-tempo-beige-hatfield-pennsylvania-usa-01",
-    "6b0e2cddffda3ca136294927": "club-car-precedent-beige-hatfield-pennsylvania-usa",
+    "6b0e2cddffda3ca136294927": "club-car-precedent-beige-hatfield-pennsylvania-usa-01",
     "6b0dd0f5ffda3ca1361f7601": "club-car-tempo-beige-hatfield-pennsylvania-usa-02",
     "6b0dc12a9198641a461531dc": "aries-classic-4-c4-shadow-black-hatfield-pennsylvania-usa-01",
     "6b0dc0dc9198641a461530b8": "aries-classic-4-forward-c4f-pearl-white-hatfield-pennsylvania-usa",
@@ -247,26 +249,31 @@
     "6b0d81ab61f0dba1bee1bfb6": "club-car-tempo-blue-hatfield-pennsylvania-usa-01",
     "6b0ae6e520c722405a6f78b0": "club-car-tempo-green-hatfield-pennsylvania-usa",
     "6b09d45420c722405a65d7da": "club-car-tempo-white-hatfield-pennsylvania-usa",
-    "6b09cbde20c722405a65639e": "club-car-precedent-beige-hatfield-pennsylvania-usa-01",
+    "6b09cbde20c722405a65639e": "club-car-precedent-beige-hatfield-pennsylvania-usa-02",
+    "6b09c43920c722405a62d25a": "club-car-tempo-white-hatfield-pennsylvania-usa-01",
     "6b098b478188aafed003ef07": "club-car-precedent-green-hatfield-pennsylvania-usa",
-    "6b0726a04853cece3d9ebe15": "club-car-tempo-white-hatfield-pennsylvania-usa-01",
-    "6b07075c5b53995c5b5896c1": "club-car-precedent-beige-hatfield-pennsylvania-usa-02",
-    "6b06fd705b53995c5b57d618": "club-car-tempo-white-hatfield-pennsylvania-usa-02",
-    "6b0622f65b53995c5b4f531c": "club-car-precedent-beige-hatfield-pennsylvania-usa-03",
+    "6b0764c44853cece3da15db4": "club-car-precedent-beige-hatfield-pennsylvania-usa-03",
+    "6b0726a04853cece3d9ebe15": "club-car-tempo-white-hatfield-pennsylvania-usa-02",
+    "6b07075c5b53995c5b5896c1": "club-car-precedent-beige-hatfield-pennsylvania-usa-04",
+    "6b06fd705b53995c5b57d618": "club-car-tempo-white-hatfield-pennsylvania-usa-03",
+    "6b0622f65b53995c5b4f531c": "club-car-precedent-beige-hatfield-pennsylvania-usa-05",
     "6b0501b1e823d4c33b388754": "club-car-tempo-blue-hatfield-pennsylvania-usa-02",
-    "6b049526e823d4c33b067584": "club-car-tempo-white-hatfield-pennsylvania-usa-03",
-    "6b01cfdbe823d4c33b677a37": "club-car-tempo-white-hatfield-pennsylvania-usa-04",
+    "6b049526e823d4c33b067584": "club-car-tempo-white-hatfield-pennsylvania-usa-04",
+    "6b01d77fe823d4c33b7a30d3": "club-car-tempo-white-hatfield-pennsylvania-usa-05",
+    "6b01cfdbe823d4c33b677a37": "club-car-tempo-white-hatfield-pennsylvania-usa-06",
+    "6b010a08e823d4c33b50d61d": "club-car-tempo-beige-hatfield-pennsylvania-usa-03",
     "6b00594ae823d4c33b4a0d5e": "club-car-tempo-red-hatfield-pennsylvania-usa",
     "6b00573ae823d4c33b49ea37": "club-car-tempo-red-hatfield-pennsylvania-usa-01",
     "6b004591e823d4c33b497bd6": "club-car-ds-beige-hatfield-pennsylvania-usa",
-    "6affb9bde823d4c33b491b5a": "club-car-tempo-white-hatfield-pennsylvania-usa-05",
-    "6aff7916e823d4c33b48eb1b": "club-car-tempo-white-hatfield-pennsylvania-usa-06",
-    "6af8ad49b0fa549fcf9ea8a9": "club-car-tempo-white-hatfield-pennsylvania-usa-07",
+    "6affb9bde823d4c33b491b5a": "club-car-tempo-white-hatfield-pennsylvania-usa-07",
+    "6aff7916e823d4c33b48eb1b": "club-car-tempo-white-hatfield-pennsylvania-usa-08",
+    "6af8ad49b0fa549fcf9ea8a9": "club-car-tempo-white-hatfield-pennsylvania-usa-09",
     "6af872d5b0fa549fcf94a7c1": "yamaha-g22-white-long-pond-pennsylvania-usa",
-    "6af78cefb0fa549fcf92cb41": "club-car-tempo-white-hatfield-pennsylvania-usa-08",
+    "6af78cefb0fa549fcf92cb41": "club-car-tempo-white-hatfield-pennsylvania-usa-10",
     "6af7522de9bf4699dc02ff54": "club-car-tempo-gray-hatfield-pennsylvania-usa",
-    "6af5b445fbe6d1d1390a8f2a": "club-car-tempo-white-hatfield-pennsylvania-usa-09",
-    "6af31763c5263ba86b5bb2b5": "club-car-tempo-white-hatfield-pennsylvania-usa-10",
+    "6af5b445fbe6d1d1390a8f2a": "club-car-tempo-white-hatfield-pennsylvania-usa-11",
+    "6af384a72a3b69b2fce5e60a": "ezgo-rxv-green-hatfield-pennsylvania-usa",
+    "6af31763c5263ba86b5bb2b5": "club-car-tempo-white-hatfield-pennsylvania-usa-12",
     "6af23f73c5263ba86b5a924c": "evolution-d5-maverick-4-plus-arctic-gray-long-pond-pennsylvania-usa",
     "6af23f14c5263ba86b5a8b5a": "evolution-d5-maverick-4-plus-mediterranean-blue-long-pond-pennsylvania-usa",
     "6af23edec5263ba86b5a8969": "evolution-d5-ranger-4-plus-arctic-gray-long-pond-pennsylvania-usa",
@@ -286,7 +293,7 @@
     "6af239ebc5263ba86b5a5f4e": "evolution-d5-ranger-4-plus-white-long-pond-pennsylvania-usa-03",
     "6af239b5c5263ba86b5a5c26": "evolution-d5-ranger-4-plus-white-long-pond-pennsylvania-usa-04",
     "6af23980c5263ba86b5a5b21": "evolution-d5-ranger-4-plus-white-long-pond-pennsylvania-usa-05",
-    "6af208ade5c8f6cc59259429": "club-car-tempo-white-hatfield-pennsylvania-usa-11",
+    "6af208ade5c8f6cc59259429": "club-car-tempo-white-hatfield-pennsylvania-usa-13",
     "6aee30e2e5c8f6cc590269b9": "ezgo-txt-white-scranton-pennsylvania-usa",
     "6aedf8ffe5c8f6cc59f31aff": "aries-classic-4-xl-c4xl-deep-crimson-hatfield-pennsylvania-usa",
     "6aedf8b7e5c8f6cc59f31651": "aries-classic-6-c6-battleship-gray-hatfield-pennsylvania-usa",
@@ -294,7 +301,7 @@
     "6aedf7c6e5c8f6cc59f30d00": "aries-classic-4-c4-champagne-mist-hatfield-pennsylvania-usa",
     "6aedf78de5c8f6cc59f30a0b": "aries-classic-4-c4-battleship-gray-hatfield-pennsylvania-usa-02",
     "6aedf3bbe5c8f6cc59f2af98": "club-car-ds-red-hatfield-pennsylvania-usa",
-    "6aedee64e5c8f6cc59f235d2": "club-car-tempo-white-hatfield-pennsylvania-usa-12",
+    "6aedee64e5c8f6cc59f235d2": "club-car-tempo-white-hatfield-pennsylvania-usa-14",
     "6aedebf2e5c8f6cc59f16a6e": "aries-classic-4-forward-c4f-pearl-white-hatfield-pennsylvania-usa-01",
     "6aeddf9cdd39a0e66c5b763c": "aries-classic-4-forward-xl-c4fxl-shadow-black-hatfield-pennsylvania-usa",
     "6aeb69967f7e5d03118aa928": "club-car-precedent-white-long-pond-pennsylvania-usa",
@@ -305,16 +312,18 @@
     "6ae3553cf3464dbe33c4153a": "club-car-tempo-gray-hatfield-pennsylvania-usa-01",
     "6ae0cd4dd2426b7830c1768b": "evolution-d5-maverick-4-mineral-white-long-pond-pennsylvania-usa",
     "6ae0bebed2426b7830c0dfe7": "evolution-d5-maverick-4-mediterranean-blue-long-pond-pennsylvania-usa",
-    "6adfae5a5753caccd96e47c4": "ezgo-rxv-champagne-hatfield-pennsylvania-usa",
+    "6adfae875753caccd96e49a9": "ezgo-rxv-champagne-hatfield-pennsylvania-usa",
+    "6adfae5a5753caccd96e47c4": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-01",
     "6adfae2e5753caccd96e461c": "ezgo-rxv-silver-hatfield-pennsylvania-usa",
     "6adfadf95753caccd96e413c": "ezgo-rxv-charcoal-hatfield-pennsylvania-usa",
-    "6adfac265753caccd96e2879": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-01",
+    "6adfac265753caccd96e2879": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-02",
     "6adfab865753caccd96e1ac4": "ezgo-rxv-silver-hatfield-pennsylvania-usa-01",
     "6adfab2d5753caccd96e15bf": "ezgo-rxv-silver-hatfield-pennsylvania-usa-02",
-    "6adfaafd5753caccd96e1354": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-02",
-    "6adfaace5753caccd96e11f1": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-03",
-    "6adfaa8f5753caccd96e1061": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-04",
-    "6adfa7188f9789493f8ca150": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-05",
+    "6adfaafd5753caccd96e1354": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-03",
+    "6adfaace5753caccd96e11f1": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-04",
+    "6adfaa8f5753caccd96e1061": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-05",
+    "6adfa9c95753caccd96e09f6": "ezgo-rxv-champane-hatfield-pennsylvania-usa",
+    "6adfa7188f9789493f8ca150": "ezgo-rxv-champagne-hatfield-pennsylvania-usa-06",
     "6ada2fd3e9a0733090d4591b": "yamaha-drive-2-glacier-hatfield-pennsylvania-usa",
     "6ada2fa6e9a0733090d4581e": "yamaha-drive-2-sun-hatfield-pennsylvania-usa",
     "6ada2f50e9a0733090d4546b": "yamaha-drive-2-frosty-hatfield-pennsylvania-usa",
@@ -322,12 +331,12 @@
     "6ada2e0ce9a0733090d4436f": "yamaha-drive-2-blue-hatfield-pennsylvania-usa",
     "6ada2ddce9a0733090d44151": "yamaha-drive-2-blue-hatfield-pennsylvania-usa-01",
     "6ada243ffd742749f42f66ec": "ezgo-txt-silver-hatfield-pennsylvania-usa",
-    "6ad8ef220e506c6f4f6d0790": "club-car-tempo-white-hatfield-pennsylvania-usa-13",
+    "6ad8ef220e506c6f4f6d0790": "club-car-tempo-white-hatfield-pennsylvania-usa-15",
     "6ad8e19213de2f636e2b2cd9": "club-car-tempo-gray-hatfield-pennsylvania-usa-02",
     "6ad8d73913de2f636e2ab537": "evolution-d5-ranger-4-plus-mediterranean-blue-hatfield-pennsylvania-usa",
     "6ad7c23313de2f636e272296": "club-car-tempo-gray-hatfield-pennsylvania-usa-03",
     "6ad79b2fb06a36d69d0c71cc": "club-car-tempo-blue-hatfield-pennsylvania-usa-03",
-    "6ad65600237a0ac5d925107b": "club-car-tempo-white-hatfield-pennsylvania-usa-14",
+    "6ad65600237a0ac5d925107b": "club-car-tempo-white-hatfield-pennsylvania-usa-16",
     "6ad39501237a0ac5d9180950": "club-car-tempo-gray-hatfield-pennsylvania-usa-04",
     "6ad2b5c1237a0ac5d91615d3": "yamaha-other-white-hatfield-pennsylvania-usa",
     "6ad2849e237a0ac5d9152767": "club-car-tempo-gray-hatfield-pennsylvania-usa-05",
@@ -367,7 +376,7 @@
     "6ac7e477a24636b64c16caea": "club-car-tempo-gray-hatfield-pennsylvania-usa-27",
     "6ac7e3d6a24636b64c16c220": "club-car-tempo-gray-hatfield-pennsylvania-usa-28",
     "6ac7a0eb66733591b081a310": "club-car-precedent-black-hatfield-pennsylvania-usa",
-    "6ac78d5c66733591b07f16f6": "club-car-tempo-white-hatfield-pennsylvania-usa-15",
+    "6ac78d5c66733591b07f16f6": "club-car-tempo-white-hatfield-pennsylvania-usa-17",
     "6ac6a51166733591b07d01e8": "club-car-tempo-gray-hatfield-pennsylvania-usa-29",
     "6ac690fc66733591b07bcb26": "club-car-tempo-gray-hatfield-pennsylvania-usa-30",
     "6ac5a0b966733591b0765644": "club-car-tempo-gray-hatfield-pennsylvania-usa-31",
@@ -429,7 +438,6 @@
     "6ab68f582a0dabe5d45c6892": "denago-rover-xl-java-green-hatfield-pennsylvania-usa",
     "6ab68f272a0dabe5d45c6757": "denago-rover-xl-java-green-hatfield-pennsylvania-usa-01",
     "6ab68efa2a0dabe5d45c6522": "denago-rover-xl-silver-hatfield-pennsylvania-usa",
-    "6ab68ec82a0dabe5d45c63c2": "denago-rover-xl-silver-hatfield-pennsylvania-usa-01",
     "6ab68e982a0dabe5d45c6260": "denago-nomad-xl-lava-hatfield-pennsylvania-usa",
     "6ab59bf32a0dabe5d452eccd": "yamaha-drive-2-beige-hatfield-pennsylvania-usa-03",
     "6ab568de2a0dabe5d44fe55c": "club-car-tempo-gray-hatfield-pennsylvania-usa-54",
@@ -466,7 +474,7 @@
     "6aac8e42da3e5296cce9f81e": "club-car-tempo-gray-hatfield-pennsylvania-usa-57",
     "6aab1d92070d8a298a969f46": "ezgo-txt-champane-hatfield-pennsylvania-usa",
     "6aa974a4c567f007ec019c22": "club-car-precedent-green-scranton-pennsylvania-usa",
-    "6aa81b8356f482f0fd3a0991": "club-car-other-green-hatfield-pennsylvania-usa",
+    "6aa81b8356f482f0fd3a0991": "club-car-other-green-hatfield-pennsylvania-usa-01",
     "6aa5950256f482f0fd2c8010": "ezgo-rxv-red-hatfield-pennsylvania-usa",
     "6aa46a0a56f482f0fddcc857": "club-car-tempo-green-hatfield-pennsylvania-usa-02",
     "6aa303d374072e3b36da6eed": "denago-rover-xl-white-scranton-pennsylvania-usa",
@@ -490,7 +498,7 @@
     "6a99a9f2520eff5323625165": "club-car-precedent-gray-scranton-pennsylvania-usa",
     "6a999cf8520eff53235fc07f": "club-car-tempo-green-hatfield-pennsylvania-usa-03",
     "6a998e7ab091f2063ee1fdf5": "club-car-precedent-beige-long-pond-pennsylvania-usa-01",
-    "6a998dbeb091f2063ee1f1b3": "club-car-tempo-white-hatfield-pennsylvania-usa-16",
+    "6a998dbeb091f2063ee1f1b3": "club-car-tempo-white-hatfield-pennsylvania-usa-18",
     "6a998d00b091f2063ee1dd2e": "club-car-precedent-beige-scranton-pennsylvania-usa-03",
     "6a998c99b091f2063ee1d5a8": "club-car-tempo-beige-scranton-pennsylvania-usa",
     "6a998c7db091f2063ee1d535": "club-car-tempo-red-hatfield-pennsylvania-usa-02",
@@ -505,9 +513,9 @@
     "6a89ae7f962340e42a34870b": "club-car-tempo-gray-scranton-pennsylvania-usa-01",
     "6a88bdf0d7d238bfb54a0bb6": "ezgo-rxv-red-hatfield-pennsylvania-usa-01",
     "6a889cb2e6b2668f49b906ca": "club-car-tempo-beige-scranton-pennsylvania-usa-01",
-    "6a889c24e6b2668f49b8fafa": "club-car-tempo-beige-hatfield-pennsylvania-usa-03",
-    "6a889b85e6b2668f49b8f2e7": "club-car-tempo-beige-hatfield-pennsylvania-usa-04",
-    "6a889a8ce6b2668f49b8ea3e": "club-car-tempo-beige-hatfield-pennsylvania-usa-05",
+    "6a889c24e6b2668f49b8fafa": "club-car-tempo-beige-hatfield-pennsylvania-usa-04",
+    "6a889b85e6b2668f49b8f2e7": "club-car-tempo-beige-hatfield-pennsylvania-usa-05",
+    "6a889a8ce6b2668f49b8ea3e": "club-car-tempo-beige-hatfield-pennsylvania-usa-06",
     "6a88993fe6b2668f49b8cac7": "club-car-precedent-beige-long-pond-pennsylvania-usa-02",
     "6a860c498a635ce53375af7b": "semmc-ev-f8-mini-white-hatfield-pennsylvania-usa",
     "6a85af36b243c569f1a1266b": "club-car-tempo-gray-hatfield-pennsylvania-usa-58",
@@ -598,9 +606,9 @@
     "6a368b88b9f67cbd0097d3c3": "club-car-tempo-black-hatfield-pennsylvania-usa-03",
     "6a34190044cb5d2a083cc534": "ezgo-rxv-white-long-pond-pennsylvania-usa",
     "6a341352d14d3444112c0721": "yamaha-g29-white-hatfield-pennsylvania-usa-01",
-    "6a340fab2932856acdeb57ee": "club-car-other-green-hatfield-pennsylvania-usa-01",
-    "6a340f192932856acdeb3ebe": "club-car-other-green-hatfield-pennsylvania-usa-02",
-    "6a340ebc2932856acdeb2e77": "club-car-other-green-hatfield-pennsylvania-usa-03",
+    "6a340fab2932856acdeb57ee": "club-car-other-green-hatfield-pennsylvania-usa-02",
+    "6a340f192932856acdeb3ebe": "club-car-other-green-hatfield-pennsylvania-usa-03",
+    "6a340ebc2932856acdeb2e77": "club-car-other-green-hatfield-pennsylvania-usa-04",
     "6a3298df500a181187b28d9b": "cushman-other-green-hatfield-pennsylvania-usa",
     "6a319df5500a181187a608fd": "club-car-tempo-black-hatfield-pennsylvania-usa-04",
     "6a2b062ff9da9a89b8220501": "ezgo-txt-green-long-pond-pennsylvania-usa-01",
@@ -620,9 +628,6 @@
     "6a28663e56905809c60e0509": "cushman-other-green-hatfield-pennsylvania-usa-01",
     "6a26fc8749521a8063d04cce": "cushman-other-green-and-black-long-pond-pennsylvania-usa",
     "6a26d47549521a8063c28cf6": "club-car-precedent-green-scranton-pennsylvania-usa-01",
-    "6a22dafa49521a8063a302fe": "denago-oxen-white-hatfield-pennsylvania-usa",
-    "6a22dabc49521a8063a2fbeb": "denago-oxen-white-hatfield-pennsylvania-usa-01",
-    "6a22da8749521a8063a2fb67": "denago-oxen-white-hatfield-pennsylvania-usa-02",
     "6a22da0a49521a8063a2f4ff": "denago-oxen-black-hatfield-pennsylvania-usa",
     "6a219768e3bda7b5ad168404": "cushman-other-green-hatfield-pennsylvania-usa-02",
     "6a20161e75a667c28810cbe2": "cushman-other-green-hatfield-pennsylvania-usa-03",
@@ -635,7 +640,7 @@
     "6a1d87b0dfca37b4fc22414f": "denago-rover-xl-matte-white-hatfield-pennsylvania-usa",
     "6a19abe757a11a3caeb3306a": "club-car-tempo-gray-hatfield-pennsylvania-usa-62",
     "6a189acc4565d34f03e57c24": "denago-nomad-xl-aqua-hatfield-pennsylvania-usa-04",
-    "6a188b674565d34f03e3957f": "club-car-precedent-beige-hatfield-pennsylvania-usa-04",
+    "6a188b674565d34f03e3957f": "club-car-precedent-beige-hatfield-pennsylvania-usa-06",
     "6a15d85c8b2b73012d8ae273": "club-car-tempo-beige-long-pond-pennsylvania-usa",
     "6a15baf806916db7739a39a7": "denago-rover-xl-aqua-long-pond-pennsylvania-usa-03",
     "6a15aa8506916db773980b6e": "denago-rover-xl-matte-black-hatfield-pennsylvania-usa-02",
@@ -744,7 +749,7 @@
     "68c58723bf550abf625dff34": "denago-nomad-xl-red-hatfield-pennsylvania-usa-02",
     "68c586ddbf550abf625dfcc0": "denago-nomad-xl-red-hatfield-pennsylvania-usa-03",
     "68c1af7abf550abf624912ac": "icon-i20ul-black-hatfield-pennsylvania-usa",
-    "68c088acbf550abf6243f13c": "club-car-precedent-beige-hatfield-pennsylvania-usa-05",
+    "68c088acbf550abf6243f13c": "club-car-precedent-beige-hatfield-pennsylvania-usa-07",
     "68bf1720bd4229e708703e3a": "denago-nomad-xl-champagne-scranton-pennsylvania-usa",
     "68bee88fbd4229e7086d9558": "denago-nomad-xl-red-long-pond-pennsylvania-usa",
     "68b894ecbd4229e70840f087": "club-car-ds-beige-hatfield-pennsylvania-usa-03",
@@ -756,7 +761,7 @@
     "68b726531101d55c5d890d38": "denago-nomad-xl-white-hatfield-pennsylvania-usa-06",
     "68b1cd7f1101d55c5d6eb484": "denago-rover-xl6-red-hatfield-pennsylvania-usa",
     "68ac92fc0302697df912efe8": "denago-nomad-xl-black-scranton-pennsylvania-usa-01",
-    "68a4bd3e5e5f0ec9356b7e1f": "club-car-precedent-beige-hatfield-pennsylvania-usa-06",
+    "68a4bd3e5e5f0ec9356b7e1f": "club-car-precedent-beige-hatfield-pennsylvania-usa-08",
     "689f90b4972d0fd09d16a740": "club-car-precedent-beige-long-pond-pennsylvania-usa-05",
     "689b4cff32e3057b145491b7": "club-car-precedent-beige-long-pond-pennsylvania-usa-06",
     "6894fa503d00226c367176a3": "evolution-d-max-xt6-arctic-gray-hatfield-pennsylvania-usa",
@@ -812,6 +817,72 @@
     "66f32abf0f4b93de4a9ed3dd": "club-car-precedent-green-hatfield-pennsylvania-usa-04"
   },
   "carts": [
+    {
+      "_id": "6b11988fd05cff38b235309b",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Other",
+        "year": "2003"
+      },
+      "retailPrice": 2000,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "Utility",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1796324456618.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1796324456622.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1796324456625.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1796324456628.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b0f2963ffda3ca13642e421",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Precedent",
+        "year": "2016"
+      },
+      "retailPrice": 3800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Beige",
+        "seatColor": "Beige",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796306810965.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796306810969.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796306810973.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796306810976.jpg"
+      ],
+      "status": "retail"
+    },
     {
       "_id": "6b0ef880ffda3ca1363d6f10",
       "cartType": {
@@ -1372,6 +1443,39 @@
       "status": "retail"
     },
     {
+      "_id": "6b09c43920c722405a62d25a",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "White",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796305216902.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796305216906.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796305216909.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796305216913.jpg"
+      ],
+      "status": "retail"
+    },
+    {
       "_id": "6b098b478188aafed003ef07",
       "cartType": {
         "make": "Club Car",
@@ -1401,6 +1505,39 @@
         "a4d87418-3001-707d-7c20-b210e0635d62-1795889448833.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1795889448836.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1795889448839.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b0764c44853cece3da15db4",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Precedent",
+        "year": "2014"
+      },
+      "retailPrice": 3800,
+      "isElectric": false,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Beige",
+        "seatColor": "Beige",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1796309239671.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1796309239676.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1796309239679.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1796309239683.jpg"
       ],
       "status": "retail"
     },
@@ -1603,6 +1740,34 @@
       "status": "retail"
     },
     {
+      "_id": "6b01d77fe823d4c33b7a30d3",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "White",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [],
+      "status": "retail"
+    },
+    {
       "_id": "6b01cfdbe823d4c33b677a37",
       "cartType": {
         "make": "Club Car",
@@ -1628,6 +1793,39 @@
         "isStreetLegal": false
       },
       "imageUrls": [],
+      "status": "retail"
+    },
+    {
+      "_id": "6b010a08e823d4c33b50d61d",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Beige",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "74886418-9041-701d-a52c-644020da930a-1796333317300.jpg",
+        "74886418-9041-701d-a52c-644020da930a-1796333317305.jpg",
+        "74886418-9041-701d-a52c-644020da930a-1796333317309.jpg",
+        "74886418-9041-701d-a52c-644020da930a-1796333317312.jpg"
+      ],
       "status": "retail"
     },
     {
@@ -1947,6 +2145,39 @@
         "34888458-2071-708e-92b2-f42f58e30499-1795014806873.jpg",
         "34888458-2071-708e-92b2-f42f58e30499-1795014806877.jpg",
         "34888458-2071-708e-92b2-f42f58e30499-1795014806880.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6af384a72a3b69b2fce5e60a",
+      "cartType": {
+        "make": "EZGO",
+        "model": "RXV",
+        "year": "2011"
+      },
+      "retailPrice": 4500,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1796315207304.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1796315207309.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1796315207313.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1796315207317.jpg"
       ],
       "status": "retail"
     },
@@ -3198,6 +3429,39 @@
       "status": "retail"
     },
     {
+      "_id": "6adfae875753caccd96e49a9",
+      "cartType": {
+        "make": "EZGO",
+        "model": "RXV",
+        "year": "2020"
+      },
+      "retailPrice": 6500,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Champagne",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796327358356.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796327358361.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796327358364.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796327358367.jpg"
+      ],
+      "status": "retail"
+    },
+    {
       "_id": "6adfae5a5753caccd96e47c4",
       "cartType": {
         "make": "EZGO",
@@ -3486,6 +3750,39 @@
         "a4d87418-3001-707d-7c20-b210e0635d62-1794426960623.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1794426960626.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1794426960629.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6adfa9c95753caccd96e09f6",
+      "cartType": {
+        "make": "EZGO",
+        "model": "RXV",
+        "year": "2020"
+      },
+      "retailPrice": 6000,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Champane",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796315713957.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796315713961.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796315713965.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796315713968.jpg"
       ],
       "status": "retail"
     },
@@ -7231,39 +7528,6 @@
         "b4c8e458-0071-70cf-23ad-d8eb8d01bcd0-1792689066566.jpg",
         "b4c8e458-0071-70cf-23ad-d8eb8d01bcd0-1792689066572.jpg",
         "b4c8e458-0071-70cf-23ad-d8eb8d01bcd0-1792689066576.jpg"
-      ],
-      "status": "retail"
-    },
-    {
-      "_id": "6ab68ec82a0dabe5d45c63c2",
-      "cartType": {
-        "make": "Denago",
-        "model": "Rover XL",
-        "year": "2026"
-      },
-      "retailPrice": 10995,
-      "isElectric": true,
-      "isUsed": false,
-      "cartAttributes": {
-        "cartColor": "Silver",
-        "seatColor": "Stone",
-        "passengers": "4 Passenger",
-        "driveTrain": "2X4",
-        "isLifted": true
-      },
-      "cartLocation": {
-        "locationId": "T1",
-        "latestStoreId": "T1",
-        "locationDescription": ""
-      },
-      "title": {
-        "isStreetLegal": true
-      },
-      "imageUrls": [
-        "34488448-00d1-7057-e2c4-e69d39ec586d-1792694959371.jpg",
-        "34488448-00d1-7057-e2c4-e69d39ec586d-1792694959376.jpg",
-        "34488448-00d1-7057-e2c4-e69d39ec586d-1792694959380.jpg",
-        "34488448-00d1-7057-e2c4-e69d39ec586d-1792694959384.jpg"
       ],
       "status": "retail"
     },
@@ -11761,8 +12025,8 @@
       "isUsed": true,
       "cartAttributes": {
         "cartColor": "Gold",
-        "seatColor": "Stone",
-        "passengers": "2 Passenger",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
         "driveTrain": "2X4",
         "isLifted": false
       },
@@ -13416,105 +13680,6 @@
       "status": "retail"
     },
     {
-      "_id": "6a22dafa49521a8063a302fe",
-      "cartType": {
-        "make": "Denago",
-        "model": "Oxen",
-        "year": "2026"
-      },
-      "retailPrice": 12995,
-      "isElectric": true,
-      "isUsed": false,
-      "cartAttributes": {
-        "cartColor": "White",
-        "seatColor": "Stone",
-        "passengers": "2 Passenger",
-        "driveTrain": "2X4",
-        "isLifted": false
-      },
-      "cartLocation": {
-        "locationId": "T1",
-        "latestStoreId": "T1",
-        "locationDescription": ""
-      },
-      "title": {
-        "isStreetLegal": false
-      },
-      "imageUrls": [
-        "a4d87418-3001-707d-7c20-b210e0635d62-1789830253311.jpg",
-        "a4d87418-3001-707d-7c20-b210e0635d62-1789830253316.jpg",
-        "a4d87418-3001-707d-7c20-b210e0635d62-1789830253319.jpg",
-        "a4d87418-3001-707d-7c20-b210e0635d62-1789830253322.jpg"
-      ],
-      "status": "retail"
-    },
-    {
-      "_id": "6a22dabc49521a8063a2fbeb",
-      "cartType": {
-        "make": "Denago",
-        "model": "Oxen",
-        "year": "2026"
-      },
-      "retailPrice": 12995,
-      "isElectric": true,
-      "isUsed": false,
-      "cartAttributes": {
-        "cartColor": "White",
-        "seatColor": "Stone",
-        "passengers": "2 Passenger",
-        "driveTrain": "2X4",
-        "isLifted": false
-      },
-      "cartLocation": {
-        "locationId": "T1",
-        "latestStoreId": "T1",
-        "locationDescription": ""
-      },
-      "title": {
-        "isStreetLegal": false
-      },
-      "imageUrls": [
-        "a4d87418-3001-707d-7c20-b210e0635d62-1785879952145.jpg",
-        "a4d87418-3001-707d-7c20-b210e0635d62-1785879952150.jpg",
-        "a4d87418-3001-707d-7c20-b210e0635d62-1785879952153.jpg",
-        "a4d87418-3001-707d-7c20-b210e0635d62-1785879952157.jpg"
-      ],
-      "status": "retail"
-    },
-    {
-      "_id": "6a22da8749521a8063a2fb67",
-      "cartType": {
-        "make": "Denago",
-        "model": "Oxen",
-        "year": "2026"
-      },
-      "retailPrice": 12995,
-      "isElectric": true,
-      "isUsed": false,
-      "cartAttributes": {
-        "cartColor": "White",
-        "seatColor": "Stone",
-        "passengers": "2 Passenger",
-        "driveTrain": "2X4",
-        "isLifted": false
-      },
-      "cartLocation": {
-        "locationId": "T1",
-        "latestStoreId": "T1",
-        "locationDescription": ""
-      },
-      "title": {
-        "isStreetLegal": false
-      },
-      "imageUrls": [
-        "f4f8a4d8-e061-7051-43fd-f1829c4de2fc-1781192926097.jpg",
-        "f4f8a4d8-e061-7051-43fd-f1829c4de2fc-1781192926102.jpg",
-        "f4f8a4d8-e061-7051-43fd-f1829c4de2fc-1781192926106.jpg",
-        "f4f8a4d8-e061-7051-43fd-f1829c4de2fc-1781192926109.jpg"
-      ],
-      "status": "retail"
-    },
-    {
       "_id": "6a22da0a49521a8063a2f4ff",
       "cartType": {
         "make": "Denago",
@@ -13723,7 +13888,7 @@
         "cartColor": "Aqua",
         "seatColor": "Stone",
         "passengers": "4 Passenger",
-        "driveTrain": "4X4",
+        "driveTrain": "2X4",
         "isLifted": true
       },
       "cartLocation": {
