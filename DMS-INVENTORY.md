@@ -33,7 +33,7 @@ Tigon DMS API ──(GitHub Action, nightly)──▶ data/inventory.json ──
   before the current year; otherwise **New**.
 - **Images:** `https://s3.amazonaws.com/prod.docs.s3/carts/` + `imageUrls[0]`,
   with a "Coming Soon" placeholder fallback when no public image exists.
-- **Phone:** every Call Now button uses `1-844-844-6638`.
+- **Phone:** every Call Now button uses `(570) 643-0152`.
 
 ## Configuration
 

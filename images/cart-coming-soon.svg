@@ -10,5 +10,5 @@
     <path d="M150 180 h140"/>
   </g>
   <text x="300" y="330" fill="#b0b0b0" font-family="Segoe UI, Tahoma, sans-serif" font-size="30" font-weight="700" text-anchor="middle">Photo Coming Soon</text>
-  <text x="300" y="365" fill="#808080" font-family="Segoe UI, Tahoma, sans-serif" font-size="18" text-anchor="middle">Call 570-643-0152 for photos</text>
+  <text x="300" y="365" fill="#808080" font-family="Segoe UI, Tahoma, sans-serif" font-size="18" text-anchor="middle">Call (570) 643-0152 for photos</text>
 </svg>
