@@ -9,8 +9,8 @@
 (function () {
   "use strict";
 
-  const PHONE_NUMBER = "570-643-0152";
-  const PHONE_TEL = "tel:570-643-0152";
+  const PHONE_NUMBER = "(570) 643-0152";
+  const PHONE_TEL = "tel:+15706430152";
   const S3_CARTS_URL = "https://s3.amazonaws.com/prod.docs.s3/carts/";
   const COMING_SOON_IMAGE = "images/cart-coming-soon.svg";
   const INVENTORY_URL = "data/inventory.json";
