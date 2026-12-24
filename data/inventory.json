@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T11:12:24.919Z",
+  "generatedAt": "2026-12-24T11:11:30.786Z",
   "source": "https://api.tigondms.com/wp-website",
-  "totalActive": 470,
-  "totalFetched": 470,
+  "totalActive": 472,
+  "totalFetched": 472,
   "statusCounts": {
-    "retail": 470
+    "retail": 472
   },
   "storeActiveCounts": {
     "T3 Tigon Long Pond": 132,
     "T5 Tigon Scranton": 100,
-    "T1 Tigon Hatfield": 238
+    "T1 Tigon Hatfield": 240
   },
   "storeIds": [
     "T1",
@@ -268,17 +268,19 @@
     "6b22ee5c58da49f8331e4832": "yamaha-drive-2-bluestone-hatfield-pennsylvania-usa",
     "6b22ee4a58da49f8331e4773": "yamaha-drive-2-armour-gray-hatfield-pennsylvania-usa",
     "6b22ee2d58da49f8331e4662": "yamaha-drive-2-coral-red-hatfield-pennsylvania-usa",
+    "6b21fe8261ece81291f08dc2": "club-car-tempo-red-hatfield-pennsylvania-usa",
     "6b21a9dd61ece81291ef0755": "club-car-tempo-white-hatfield-pennsylvania-usa-01",
     "6b21a6eb61ece81291eed5d2": "club-car-precedent-beige-hatfield-pennsylvania-usa",
     "6b21944361ece81291edd0b6": "club-car-tempo-white-hatfield-pennsylvania-usa-02",
     "6b204cac9319a47a09c3073c": "club-car-tempo-green-hatfield-pennsylvania-usa",
     "6b204ca09319a47a09c3071a": "club-car-tempo-green-hatfield-pennsylvania-usa-01",
     "6b204c8c9319a47a09c306cf": "club-car-tempo-green-hatfield-pennsylvania-usa-02",
-    "6b204c719319a47a09c3060f": "club-car-tempo-green-hatfield-pennsylvania-usa-03",
-    "6b204c5b9319a47a09c305db": "club-car-tempo-green-hatfield-pennsylvania-usa-04",
-    "6b204c549319a47a09c305cb": "club-car-tempo-green-hatfield-pennsylvania-usa-05",
-    "6b204c3b9319a47a09c30586": "club-car-tempo-green-hatfield-pennsylvania-usa-06",
-    "6b204c349319a47a09c304de": "club-car-tempo-green-hatfield-pennsylvania-usa-07",
+    "6b204c859319a47a09c306bb": "club-car-tempo-green-hatfield-pennsylvania-usa-03",
+    "6b204c719319a47a09c3060f": "club-car-tempo-green-hatfield-pennsylvania-usa-04",
+    "6b204c5b9319a47a09c305db": "club-car-tempo-green-hatfield-pennsylvania-usa-05",
+    "6b204c549319a47a09c305cb": "club-car-tempo-green-hatfield-pennsylvania-usa-06",
+    "6b204c3b9319a47a09c30586": "club-car-tempo-green-hatfield-pennsylvania-usa-07",
+    "6b204c349319a47a09c304de": "club-car-tempo-green-hatfield-pennsylvania-usa-08",
     "6b1cc23a1352d574980c9395": "club-car-tempo-white-hatfield-pennsylvania-usa-03",
     "6b19b43d659cca6a4523bfb2": "denago-rover-xl6-150ah-glacier-hatfield-pennsylvania-usa",
     "6b19b3fd659cca6a4523bd54": "denago-rover-xl6-150ah-silver-hatfield-pennsylvania-usa",
@@ -292,7 +294,7 @@
     "6b144ad16dd40d73b95ca691": "club-car-tempo-white-hatfield-pennsylvania-usa-05",
     "6b1340946dd40d73b9551de2": "club-car-tempo-white-hatfield-pennsylvania-usa-06",
     "6b1302faf7e43e9fda2a5c99": "club-car-precedent-beige-hatfield-pennsylvania-usa-01",
-    "6b11674bffda3ca1364f8d78": "club-car-tempo-green-hatfield-pennsylvania-usa-08",
+    "6b11674bffda3ca1364f8d78": "club-car-tempo-green-hatfield-pennsylvania-usa-09",
     "6b0f1f5effda3ca136423d8c": "club-car-tempo-white-hatfield-pennsylvania-usa-07",
     "6b0eccc7ffda3ca13629fc48": "club-car-tempo-beige-hatfield-pennsylvania-usa",
     "6b0dc12a9198641a461531dc": "aries-classic-4-c4-shadow-black-hatfield-pennsylvania-usa",
@@ -304,7 +306,7 @@
     "6b0b002b20c722405a963044": "ezgo-rxv-white-long-pond-pennsylvania-usa",
     "6b049526e823d4c33b067584": "club-car-tempo-white-hatfield-pennsylvania-usa-09",
     "6b01cfdbe823d4c33b677a37": "club-car-tempo-white-hatfield-pennsylvania-usa-10",
-    "6b00573ae823d4c33b49ea37": "club-car-tempo-red-hatfield-pennsylvania-usa",
+    "6b00573ae823d4c33b49ea37": "club-car-tempo-red-hatfield-pennsylvania-usa-01",
     "6af384a72a3b69b2fce5e60a": "ezgo-rxv-green-hatfield-pennsylvania-usa",
     "6af23f73c5263ba86b5a924c": "evolution-d5-maverick-4-plus-arctic-gray-long-pond-pennsylvania-usa",
     "6af23f14c5263ba86b5a8b5a": "evolution-d5-maverick-4-plus-mediterranean-blue-long-pond-pennsylvania-usa",
@@ -451,9 +453,9 @@
     "6a998e47b091f2063ee1fcab": "club-car-tempo-white-long-pond-pennsylvania-usa",
     "6a998d00b091f2063ee1dd2e": "club-car-precedent-beige-scranton-pennsylvania-usa-03",
     "6a998c99b091f2063ee1d5a8": "club-car-tempo-beige-scranton-pennsylvania-usa",
-    "6a998c7db091f2063ee1d535": "club-car-tempo-red-hatfield-pennsylvania-usa-01",
+    "6a998c7db091f2063ee1d535": "club-car-tempo-red-hatfield-pennsylvania-usa-02",
     "6a998c5eb091f2063ee1d4eb": "club-car-tempo-green-scranton-pennsylvania-usa",
-    "6a998c41b091f2063ee1d077": "club-car-tempo-red-hatfield-pennsylvania-usa-02",
+    "6a998c41b091f2063ee1d077": "club-car-tempo-red-hatfield-pennsylvania-usa-03",
     "6a984841c3e4a8b0355f46fc": "club-car-tempo-gray-scranton-pennsylvania-usa",
     "6a8ca7fff523449802473b06": "yamaha-g29-green-hatfield-pennsylvania-usa",
     "6a8ca77cf523449802472fef": "yamaha-drive-2-green-hatfield-pennsylvania-usa",
@@ -471,9 +473,9 @@
     "6a83237a1a88e70ff1767853": "denago-nomad-xl-aqua-scranton-pennsylvania-usa-01",
     "6a8322561a88e70ff1765cac": "denago-nomad-xl-matte-white-scranton-pennsylvania-usa",
     "6a831d06374cbf80d2f86a23": "denago-rover-xl6-gray-scranton-pennsylvania-usa-01",
-    "6a7cd062778c10371231eff0": "club-car-tempo-green-hatfield-pennsylvania-usa-09",
-    "6a7ccf31778c10371231e26e": "club-car-tempo-green-hatfield-pennsylvania-usa-10",
-    "6a7cce75778c10371231de81": "club-car-tempo-green-hatfield-pennsylvania-usa-11",
+    "6a7cd062778c10371231eff0": "club-car-tempo-green-hatfield-pennsylvania-usa-10",
+    "6a7ccf31778c10371231e26e": "club-car-tempo-green-hatfield-pennsylvania-usa-11",
+    "6a7cce75778c10371231de81": "club-car-tempo-green-hatfield-pennsylvania-usa-12",
     "6a7ccdc2778c10371231d11c": "club-car-tempo-green-long-pond-pennsylvania-usa",
     "6a7cb04e414460a9de375dff": "club-car-tempo-gray-long-pond-pennsylvania-usa-01",
     "6a7c902e414460a9de34e149": "club-car-tempo-gray-long-pond-pennsylvania-usa-02",
@@ -1669,6 +1671,39 @@
       "status": "retail"
     },
     {
+      "_id": "6b21fe8261ece81291f08dc2",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Red",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "74886418-9041-701d-a52c-644020da930a-1798058003539.jpg",
+        "74886418-9041-701d-a52c-644020da930a-1798058003543.jpg",
+        "74886418-9041-701d-a52c-644020da930a-1798058003546.jpg",
+        "74886418-9041-701d-a52c-644020da930a-1798058003549.jpg"
+      ],
+      "status": "retail"
+    },
+    {
       "_id": "6b21a9dd61ece81291ef0755",
       "cartType": {
         "make": "Club Car",
@@ -1863,6 +1898,39 @@
         "34888458-2071-708e-92b2-f42f58e30499-1797962966205.jpg",
         "34888458-2071-708e-92b2-f42f58e30499-1797962966209.jpg",
         "34888458-2071-708e-92b2-f42f58e30499-1797962966213.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b204c859319a47a09c306bb",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2023"
+      },
+      "retailPrice": 3800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Beige",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798056445690.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798056445694.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798056445697.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798056445700.jpg"
       ],
       "status": "retail"
     },
