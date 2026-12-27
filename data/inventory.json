@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T10:49:45.113Z",
+  "generatedAt": "2026-12-27T10:57:50.167Z",
   "source": "https://api.tigondms.com/wp-website",
-  "totalActive": 472,
-  "totalFetched": 472,
+  "totalActive": 482,
+  "totalFetched": 482,
   "statusCounts": {
-    "retail": 472
+    "retail": 482
   },
   "storeActiveCounts": {
+    "T1 Tigon Hatfield": 250,
     "T3 Tigon Long Pond": 132,
-    "T5 Tigon Scranton": 100,
-    "T1 Tigon Hatfield": 240
+    "T5 Tigon Scranton": 100
   },
   "storeIds": [
     "T1",
@@ -239,6 +239,17 @@
     }
   ],
   "slugMap": {
+    "6b2ae80c176a6c63209037a3": "club-car-carryall-500-green-hatfield-pennsylvania-usa",
+    "6b2ae7de176a6c6320903589": "club-car-carryall-500-green-hatfield-pennsylvania-usa-01",
+    "6b2ae7b2176a6c6320903276": "club-car-carryall-500-green-hatfield-pennsylvania-usa-02",
+    "6b2ae785176a6c632090311a": "club-car-carryall-500-green-hatfield-pennsylvania-usa-03",
+    "6b2ae70f176a6c6320902d8f": "club-car-carryall-500-green-hatfield-pennsylvania-usa-04",
+    "6b2ae6d2176a6c6320902c5b": "club-car-carryall-700-green-hatfield-pennsylvania-usa",
+    "6b2ae698176a6c6320902b4d": "club-car-carryall-700-green-hatfield-pennsylvania-usa-01",
+    "6b2ae614176a6c6320902956": "club-car-carryall-700-green-hatfield-pennsylvania-usa-02",
+    "6b2ae5d2176a6c63209027e0": "club-car-carryall-700-green-hatfield-pennsylvania-usa-03",
+    "6b2ae522176a6c632090244e": "club-car-carryall-700-green-hatfield-pennsylvania-usa-04",
+    "6b2ae37b176a6c63209011c8": "club-car-carryall-700-green-hatfield-pennsylvania-usa-05",
     "6b29a09b6fea45fd8b848699": "aries-classic-4-c4-shadow-black-long-pond-pennsylvania-usa",
     "6b29a08a6fea45fd8b848430": "aries-classic-4-c4-deep-crimson-long-pond-pennsylvania-usa",
     "6b29a0796fea45fd8b8482ab": "aries-classic-4-c4-evergreen-long-pond-pennsylvania-usa",
@@ -481,7 +492,7 @@
     "6a7c902e414460a9de34e149": "club-car-tempo-gray-long-pond-pennsylvania-usa-02",
     "6a7c7cf2414460a9de34241b": "denago-rover-xxl-scarlet-hatfield-pennsylvania-usa",
     "6a7c7ba6414460a9de341765": "denago-rover-xxl-matte-black-hatfield-pennsylvania-usa",
-    "6a79f473abf2084b4896030a": "club-car-carryall-500-green-hatfield-pennsylvania-usa",
+    "6a79f473abf2084b4896030a": "club-car-carryall-500-green-hatfield-pennsylvania-usa-05",
     "6a79f315abf2084b4895dbda": "club-car-tempo-gray-scranton-pennsylvania-usa-02",
     "6a748a18ee1e4e05db20285b": "yamaha-g29-white-scranton-pennsylvania-usa",
     "6a721b5d10373af6082ce121": "denago-rover-xl-matte-white-scranton-pennsylvania-usa",
@@ -540,7 +551,6 @@
     "6a3aeacb483d19b1ef962c0e": "denago-rover-xl-aqua-scranton-pennsylvania-usa-01",
     "6a3abeab87950d30a029948d": "club-car-ds-green-scranton-pennsylvania-usa",
     "6a39538b87950d30a005793a": "denago-rover-xl-scarlet-long-pond-pennsylvania-usa",
-    "6a3943f187950d30a0ff4047": "denago-nomad-xl-lava-hatfield-pennsylvania-usa",
     "6a3587280532a0b793f7b033": "club-car-tempo-black-long-pond-pennsylvania-usa",
     "6a34190044cb5d2a083cc534": "ezgo-rxv-white-long-pond-pennsylvania-usa-01",
     "6a341352d14d3444112c0721": "yamaha-g29-white-hatfield-pennsylvania-usa-02",
@@ -713,6 +723,369 @@
     "66f32abf0f4b93de4a9ed3dd": "club-car-precedent-green-hatfield-pennsylvania-usa-02"
   },
   "carts": [
+    {
+      "_id": "6b2ae80c176a6c63209037a3",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 500",
+        "year": "2023"
+      },
+      "retailPrice": 6495,
+      "isElectric": false,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1798047787554.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798047787559.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798047787562.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798047787565.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b2ae7de176a6c6320903589",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 500",
+        "year": "2023"
+      },
+      "retailPrice": 6495,
+      "isElectric": false,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798038560391.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798038560396.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798038560399.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798038560403.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b2ae7b2176a6c6320903276",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 500",
+        "year": "2023"
+      },
+      "retailPrice": 6495,
+      "isElectric": false,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798296148249.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798296148254.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798296148257.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798296148261.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b2ae785176a6c632090311a",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 500",
+        "year": "2023"
+      },
+      "retailPrice": 6495,
+      "isElectric": false,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1798041014464.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798041014469.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798041014472.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798041014475.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b2ae70f176a6c6320902d8f",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 500",
+        "year": "2023"
+      },
+      "retailPrice": 6495,
+      "isElectric": false,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798038781677.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798038781691.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798038781696.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798038781703.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b2ae6d2176a6c6320902c5b",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 700",
+        "year": "2020"
+      },
+      "retailPrice": 6495,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798035687571.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798035687577.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798035687580.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798035687583.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b2ae698176a6c6320902b4d",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 700",
+        "year": "2020"
+      },
+      "retailPrice": 6495,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1798036928901.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798036928906.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798036928909.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798036928912.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b2ae614176a6c6320902956",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 700",
+        "year": "2020"
+      },
+      "retailPrice": 6495,
+      "isElectric": false,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798043854259.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798043854264.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798043854267.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798043854270.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b2ae5d2176a6c63209027e0",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 700",
+        "year": "2020"
+      },
+      "retailPrice": 6495,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798039773766.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798039773770.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798039773773.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798039773776.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b2ae522176a6c632090244e",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 700",
+        "year": "2020"
+      },
+      "retailPrice": 6495,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798039753216.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798039753221.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798039753224.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798039753226.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b2ae37b176a6c63209011c8",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Carryall 700",
+        "year": "2020"
+      },
+      "retailPrice": 6495,
+      "isElectric": false,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Stone",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797975391260.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797975391265.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797975391268.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797975391271.jpg"
+      ],
+      "status": "retail"
+    },
     {
       "_id": "6b29a09b6fea45fd8b848699",
       "cartType": {
@@ -10640,39 +11013,6 @@
         "64283408-70d1-702c-89f5-3c92ff566622-1782141832619.jpg",
         "64283408-70d1-702c-89f5-3c92ff566622-1782141832622.jpg",
         "64283408-70d1-702c-89f5-3c92ff566622-1782141832625.jpg"
-      ],
-      "status": "retail"
-    },
-    {
-      "_id": "6a3943f187950d30a0ff4047",
-      "cartType": {
-        "make": "Denago",
-        "model": "Nomad XL",
-        "year": "2026"
-      },
-      "retailPrice": 9995,
-      "isElectric": true,
-      "isUsed": false,
-      "cartAttributes": {
-        "cartColor": "Lava",
-        "seatColor": "Stone",
-        "passengers": "4 Passenger",
-        "driveTrain": "2X4",
-        "isLifted": true
-      },
-      "cartLocation": {
-        "locationId": "T1",
-        "latestStoreId": "T1",
-        "locationDescription": ""
-      },
-      "title": {
-        "isStreetLegal": true
-      },
-      "imageUrls": [
-        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1796671163277.jpg",
-        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1796671163281.jpg",
-        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1796671163284.jpg",
-        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1796671163287.jpg"
       ],
       "status": "retail"
     },
