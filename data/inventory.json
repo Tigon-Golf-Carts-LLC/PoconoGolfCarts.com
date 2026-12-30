@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T10:57:50.167Z",
+  "generatedAt": "2026-12-30T11:35:33.675Z",
   "source": "https://api.tigondms.com/wp-website",
-  "totalActive": 482,
-  "totalFetched": 482,
+  "totalActive": 503,
+  "totalFetched": 503,
   "statusCounts": {
-    "retail": 482
+    "retail": 503
   },
   "storeActiveCounts": {
-    "T1 Tigon Hatfield": 250,
+    "T1 Tigon Hatfield": 271,
     "T3 Tigon Long Pond": 132,
     "T5 Tigon Scranton": 100
   },
@@ -68,6 +68,10 @@
     {
       "key": "tara",
       "label": "Tara"
+    },
+    {
+      "key": "toro",
+      "label": "Toro"
     },
     {
       "key": "yamaha",
@@ -239,6 +243,7 @@
     }
   ],
   "slugMap": {
+    "6b32c28e1eda50a009572a7e": "club-car-tempo-white-hatfield-pennsylvania-usa",
     "6b2ae80c176a6c63209037a3": "club-car-carryall-500-green-hatfield-pennsylvania-usa",
     "6b2ae7de176a6c6320903589": "club-car-carryall-500-green-hatfield-pennsylvania-usa-01",
     "6b2ae7b2176a6c6320903276": "club-car-carryall-500-green-hatfield-pennsylvania-usa-02",
@@ -275,49 +280,69 @@
     "6b254dff989cf1b8be0daa1c": "denago-nomad-xl-java-green-long-pond-pennsylvania-usa",
     "6b254dee989cf1b8be0da965": "denago-nomad-xl-gray-long-pond-pennsylvania-usa",
     "6b254dcd989cf1b8be0da945": "denago-nomad-xl-aqua-long-pond-pennsylvania-usa",
-    "6b22f61d58da49f8331ec1e5": "club-car-tempo-white-hatfield-pennsylvania-usa",
+    "6b22f61d58da49f8331ec1e5": "club-car-tempo-white-hatfield-pennsylvania-usa-01",
+    "6b22f58c58da49f8331ebc8a": "club-car-tempo-white-hatfield-pennsylvania-usa-02",
+    "6b22f22f58da49f8331e7e74": "club-car-tempo-white-hatfield-pennsylvania-usa-03",
+    "6b22f12158da49f8331e73b9": "club-car-tempo-white-hatfield-pennsylvania-usa-04",
     "6b22ee5c58da49f8331e4832": "yamaha-drive-2-bluestone-hatfield-pennsylvania-usa",
     "6b22ee4a58da49f8331e4773": "yamaha-drive-2-armour-gray-hatfield-pennsylvania-usa",
     "6b22ee2d58da49f8331e4662": "yamaha-drive-2-coral-red-hatfield-pennsylvania-usa",
+    "6b22eb0d58da49f8331e206a": "club-car-tempo-white-hatfield-pennsylvania-usa-05",
+    "6b22d90a58da49f8331cdd57": "club-car-tempo-green-hatfield-pennsylvania-usa",
+    "6b22d76158da49f8331caaed": "club-car-tempo-green-hatfield-pennsylvania-usa-01",
+    "6b22d47458da49f8331bd751": "club-car-tempo-green-hatfield-pennsylvania-usa-02",
+    "6b22928361ece81291f390a1": "club-car-tempo-blue-hatfield-pennsylvania-usa",
     "6b21fe8261ece81291f08dc2": "club-car-tempo-red-hatfield-pennsylvania-usa",
-    "6b21a9dd61ece81291ef0755": "club-car-tempo-white-hatfield-pennsylvania-usa-01",
+    "6b21a9dd61ece81291ef0755": "club-car-tempo-white-hatfield-pennsylvania-usa-06",
     "6b21a6eb61ece81291eed5d2": "club-car-precedent-beige-hatfield-pennsylvania-usa",
-    "6b21944361ece81291edd0b6": "club-car-tempo-white-hatfield-pennsylvania-usa-02",
-    "6b204cac9319a47a09c3073c": "club-car-tempo-green-hatfield-pennsylvania-usa",
-    "6b204ca09319a47a09c3071a": "club-car-tempo-green-hatfield-pennsylvania-usa-01",
-    "6b204c8c9319a47a09c306cf": "club-car-tempo-green-hatfield-pennsylvania-usa-02",
-    "6b204c859319a47a09c306bb": "club-car-tempo-green-hatfield-pennsylvania-usa-03",
-    "6b204c719319a47a09c3060f": "club-car-tempo-green-hatfield-pennsylvania-usa-04",
-    "6b204c5b9319a47a09c305db": "club-car-tempo-green-hatfield-pennsylvania-usa-05",
-    "6b204c549319a47a09c305cb": "club-car-tempo-green-hatfield-pennsylvania-usa-06",
-    "6b204c3b9319a47a09c30586": "club-car-tempo-green-hatfield-pennsylvania-usa-07",
-    "6b204c349319a47a09c304de": "club-car-tempo-green-hatfield-pennsylvania-usa-08",
-    "6b1cc23a1352d574980c9395": "club-car-tempo-white-hatfield-pennsylvania-usa-03",
+    "6b21944361ece81291edd0b6": "club-car-tempo-white-hatfield-pennsylvania-usa-07",
+    "6b204cac9319a47a09c3073c": "club-car-tempo-green-hatfield-pennsylvania-usa-03",
+    "6b204ca09319a47a09c3071a": "club-car-tempo-green-hatfield-pennsylvania-usa-04",
+    "6b204c8c9319a47a09c306cf": "club-car-tempo-green-hatfield-pennsylvania-usa-05",
+    "6b204c859319a47a09c306bb": "club-car-tempo-green-hatfield-pennsylvania-usa-06",
+    "6b204c719319a47a09c3060f": "club-car-tempo-green-hatfield-pennsylvania-usa-07",
+    "6b204c6a9319a47a09c30600": "club-car-tempo-green-hatfield-pennsylvania-usa-08",
+    "6b204c5b9319a47a09c305db": "club-car-tempo-green-hatfield-pennsylvania-usa-09",
+    "6b204c549319a47a09c305cb": "club-car-tempo-green-hatfield-pennsylvania-usa-10",
+    "6b204c419319a47a09c3059e": "club-car-tempo-green-hatfield-pennsylvania-usa-11",
+    "6b204c3b9319a47a09c30586": "club-car-tempo-green-hatfield-pennsylvania-usa-12",
+    "6b204c349319a47a09c304de": "club-car-tempo-green-hatfield-pennsylvania-usa-13",
+    "6b1cc23a1352d574980c9395": "club-car-tempo-white-hatfield-pennsylvania-usa-08",
+    "6b1aef4294ad1601c02b76d3": "club-car-tempo-blue-hatfield-pennsylvania-usa-01",
+    "6b1aa89a659cca6a452661db": "club-car-tempo-green-hatfield-pennsylvania-usa-14",
     "6b19b43d659cca6a4523bfb2": "denago-rover-xl6-150ah-glacier-hatfield-pennsylvania-usa",
     "6b19b3fd659cca6a4523bd54": "denago-rover-xl6-150ah-silver-hatfield-pennsylvania-usa",
     "6b19afd3659cca6a45238f04": "denago-rover-xl6-150ah-silver-hatfield-pennsylvania-usa-01",
     "6b19af68659cca6a4523853f": "denago-rover-xl-ultra-glacier-hatfield-pennsylvania-usa",
     "6b19aeeb659cca6a45237a87": "denago-rover-xl-ultra-java-green-hatfield-pennsylvania-usa",
     "6b19ae63659cca6a452376ca": "denago-rover-xl-ultra-black-hatfield-pennsylvania-usa",
+    "6b198ad56677b3e4c8459098": "club-car-tempo-green-hatfield-pennsylvania-usa-15",
     "6b19465d5afd75b54604f8ba": "club-car-other-black-hatfield-pennsylvania-usa",
-    "6b1877b25afd75b54603a3bd": "club-car-tempo-white-hatfield-pennsylvania-usa-04",
+    "6b1879dc5afd75b54603c469": "club-car-tempo-green-hatfield-pennsylvania-usa-16",
+    "6b1877b25afd75b54603a3bd": "club-car-tempo-white-hatfield-pennsylvania-usa-09",
     "6b183aac1173239999627a04": "club-car-precedent-green-hatfield-pennsylvania-usa",
-    "6b144ad16dd40d73b95ca691": "club-car-tempo-white-hatfield-pennsylvania-usa-05",
-    "6b1340946dd40d73b9551de2": "club-car-tempo-white-hatfield-pennsylvania-usa-06",
+    "6b18139b032d9a067e1b3852": "club-car-tempo-green-hatfield-pennsylvania-usa-17",
+    "6b144ad16dd40d73b95ca691": "club-car-tempo-white-hatfield-pennsylvania-usa-10",
+    "6b1426936dd40d73b9584e2c": "club-car-tempo-green-hatfield-pennsylvania-usa-18",
+    "6b1340946dd40d73b9551de2": "club-car-tempo-white-hatfield-pennsylvania-usa-11",
     "6b1302faf7e43e9fda2a5c99": "club-car-precedent-beige-hatfield-pennsylvania-usa-01",
-    "6b11674bffda3ca1364f8d78": "club-car-tempo-green-hatfield-pennsylvania-usa-09",
-    "6b0f1f5effda3ca136423d8c": "club-car-tempo-white-hatfield-pennsylvania-usa-07",
+    "6b11674bffda3ca1364f8d78": "club-car-tempo-green-hatfield-pennsylvania-usa-19",
+    "6b0f1f5effda3ca136423d8c": "club-car-tempo-white-hatfield-pennsylvania-usa-12",
     "6b0eccc7ffda3ca13629fc48": "club-car-tempo-beige-hatfield-pennsylvania-usa",
     "6b0dc12a9198641a461531dc": "aries-classic-4-c4-shadow-black-hatfield-pennsylvania-usa",
     "6b0dc0919198641a46152df7": "aries-signature-4-forward-awd-s4f-awd-battleship-gray-hatfield-pennsylvania-usa",
+    "6b0dc0219198641a46152446": "club-car-tempo-blue-hatfield-pennsylvania-usa-02",
     "6b0dc00c9198641a461523b4": "aries-classic-4-xl-c4xl-shadow-black-hatfield-pennsylvania-usa",
     "6b0dbf739198641a46151f83": "aries-signature-4-forward-awd-s4f-awd-pearl-white-hatfield-pennsylvania-usa",
     "6b0dbf2c9198641a46151e4a": "aries-classic-4-xl-c4xl-bahama-blue-hatfield-pennsylvania-usa",
-    "6b0d924461f0dba1bee400da": "club-car-tempo-white-hatfield-pennsylvania-usa-08",
+    "6b0d924461f0dba1bee400da": "club-car-tempo-white-hatfield-pennsylvania-usa-13",
+    "6b0d81ab61f0dba1bee1bfb6": "club-car-tempo-blue-hatfield-pennsylvania-usa-03",
     "6b0b002b20c722405a963044": "ezgo-rxv-white-long-pond-pennsylvania-usa",
-    "6b049526e823d4c33b067584": "club-car-tempo-white-hatfield-pennsylvania-usa-09",
-    "6b01cfdbe823d4c33b677a37": "club-car-tempo-white-hatfield-pennsylvania-usa-10",
+    "6b049526e823d4c33b067584": "club-car-tempo-white-hatfield-pennsylvania-usa-14",
+    "6b01cfdbe823d4c33b677a37": "club-car-tempo-white-hatfield-pennsylvania-usa-15",
+    "6b010a08e823d4c33b50d61d": "club-car-tempo-beige-hatfield-pennsylvania-usa-01",
     "6b00573ae823d4c33b49ea37": "club-car-tempo-red-hatfield-pennsylvania-usa-01",
+    "6afc9a9fb8ce5d0f6e68337f": "club-car-tempo-blue-hatfield-pennsylvania-usa-04",
     "6af384a72a3b69b2fce5e60a": "ezgo-rxv-green-hatfield-pennsylvania-usa",
     "6af23f73c5263ba86b5a924c": "evolution-d5-maverick-4-plus-arctic-gray-long-pond-pennsylvania-usa",
     "6af23f14c5263ba86b5a8b5a": "evolution-d5-maverick-4-plus-mediterranean-blue-long-pond-pennsylvania-usa",
@@ -338,7 +363,7 @@
     "6af239ebc5263ba86b5a5f4e": "evolution-d5-ranger-4-plus-white-long-pond-pennsylvania-usa-03",
     "6af239b5c5263ba86b5a5c26": "evolution-d5-ranger-4-plus-white-long-pond-pennsylvania-usa-04",
     "6af23980c5263ba86b5a5b21": "evolution-d5-ranger-4-plus-white-long-pond-pennsylvania-usa-05",
-    "6af208ade5c8f6cc59259429": "club-car-tempo-white-hatfield-pennsylvania-usa-11",
+    "6af208ade5c8f6cc59259429": "club-car-tempo-white-hatfield-pennsylvania-usa-16",
     "6aedf8ffe5c8f6cc59f31aff": "aries-classic-4-xl-c4xl-deep-crimson-hatfield-pennsylvania-usa",
     "6aedf7c6e5c8f6cc59f30d00": "aries-classic-4-c4-champagne-mist-hatfield-pennsylvania-usa",
     "6aedf78de5c8f6cc59f30a0b": "aries-classic-4-c4-battleship-gray-hatfield-pennsylvania-usa",
@@ -382,7 +407,7 @@
     "6ac81bc5a24636b64c1a0054": "club-car-tempo-gray-hatfield-pennsylvania-usa-09",
     "6ac812dca24636b64c19f3c2": "club-car-tempo-gray-hatfield-pennsylvania-usa-10",
     "6ac7a0eb66733591b081a310": "club-car-precedent-black-hatfield-pennsylvania-usa",
-    "6ac78d5c66733591b07f16f6": "club-car-tempo-white-hatfield-pennsylvania-usa-12",
+    "6ac78d5c66733591b07f16f6": "club-car-tempo-white-hatfield-pennsylvania-usa-17",
     "6ac12f3fb0b64bb86d6ae0b0": "club-car-tempo-gray-hatfield-pennsylvania-usa-11",
     "6abeac053a915383ac5c22bf": "evolution-d5-maverick-4-plus-black-hatfield-pennsylvania-usa",
     "6abeabce3a915383ac5c1f7d": "evolution-d5-maverick-4-plus-mediterranean-blue-hatfield-pennsylvania-usa",
@@ -472,8 +497,8 @@
     "6a8ca77cf523449802472fef": "yamaha-drive-2-green-hatfield-pennsylvania-usa",
     "6a89ae7f962340e42a34870b": "club-car-tempo-gray-scranton-pennsylvania-usa-01",
     "6a889cb2e6b2668f49b906ca": "club-car-tempo-beige-scranton-pennsylvania-usa-01",
-    "6a889b85e6b2668f49b8f2e7": "club-car-tempo-beige-hatfield-pennsylvania-usa-01",
-    "6a889a8ce6b2668f49b8ea3e": "club-car-tempo-beige-hatfield-pennsylvania-usa-02",
+    "6a889b85e6b2668f49b8f2e7": "club-car-tempo-beige-hatfield-pennsylvania-usa-02",
+    "6a889a8ce6b2668f49b8ea3e": "club-car-tempo-beige-hatfield-pennsylvania-usa-03",
     "6a88993fe6b2668f49b8cac7": "club-car-precedent-beige-long-pond-pennsylvania-usa-02",
     "6a88961ee6b2668f49b6dc56": "club-car-tempo-beige-long-pond-pennsylvania-usa",
     "6a860c498a635ce53375af7b": "semmc-ev-f8-mini-white-hatfield-pennsylvania-usa",
@@ -484,9 +509,9 @@
     "6a83237a1a88e70ff1767853": "denago-nomad-xl-aqua-scranton-pennsylvania-usa-01",
     "6a8322561a88e70ff1765cac": "denago-nomad-xl-matte-white-scranton-pennsylvania-usa",
     "6a831d06374cbf80d2f86a23": "denago-rover-xl6-gray-scranton-pennsylvania-usa-01",
-    "6a7cd062778c10371231eff0": "club-car-tempo-green-hatfield-pennsylvania-usa-10",
-    "6a7ccf31778c10371231e26e": "club-car-tempo-green-hatfield-pennsylvania-usa-11",
-    "6a7cce75778c10371231de81": "club-car-tempo-green-hatfield-pennsylvania-usa-12",
+    "6a7cd062778c10371231eff0": "club-car-tempo-green-hatfield-pennsylvania-usa-20",
+    "6a7ccf31778c10371231e26e": "club-car-tempo-green-hatfield-pennsylvania-usa-21",
+    "6a7cce75778c10371231de81": "club-car-tempo-green-hatfield-pennsylvania-usa-22",
     "6a7ccdc2778c10371231d11c": "club-car-tempo-green-long-pond-pennsylvania-usa",
     "6a7cb04e414460a9de375dff": "club-car-tempo-gray-long-pond-pennsylvania-usa-01",
     "6a7c902e414460a9de34e149": "club-car-tempo-gray-long-pond-pennsylvania-usa-02",
@@ -554,6 +579,7 @@
     "6a3587280532a0b793f7b033": "club-car-tempo-black-long-pond-pennsylvania-usa",
     "6a34190044cb5d2a083cc534": "ezgo-rxv-white-long-pond-pennsylvania-usa-01",
     "6a341352d14d3444112c0721": "yamaha-g29-white-hatfield-pennsylvania-usa-02",
+    "6a3411dc2932856acdebd790": "toro-other-red-hatfield-pennsylvania-usa",
     "6a340fab2932856acdeb57ee": "club-car-other-green-hatfield-pennsylvania-usa",
     "6a340f192932856acdeb3ebe": "club-car-other-green-hatfield-pennsylvania-usa-01",
     "6a340ebc2932856acdeb2e77": "club-car-other-green-hatfield-pennsylvania-usa-02",
@@ -645,12 +671,11 @@
     "690b9f8a7b8a9714b7485b55": "tara-spirit-plus-beige-scranton-pennsylvania-usa",
     "690b9a997b8a9714b7484004": "tara-spirit-plus-beige-hatfield-pennsylvania-usa-02",
     "690b99b37b8a9714b7483cb8": "tara-spirit-plus-beige-hatfield-pennsylvania-usa-03",
-    "690b97cb7b8a9714b74837b8": "tara-spirit-plus-beige-hatfield-pennsylvania-usa-04",
     "690b94f47b8a9714b7482070": "tara-beige-scranton-pennsylvania-usa",
     "690b94467b8a9714b7481583": "tara-spirit-plus-beige-scranton-pennsylvania-usa-01",
-    "690b877c7b8a9714b747afea": "tara-spirit-plus-beige-hatfield-pennsylvania-usa-05",
+    "690b877c7b8a9714b747afea": "tara-spirit-plus-beige-hatfield-pennsylvania-usa-04",
     "690b87357b8a9714b747ad47": "tara-spirit-plus-beige-scranton-pennsylvania-usa-02",
-    "690b83df7b8a9714b7479b6a": "tara-spirit-plus-beige-hatfield-pennsylvania-usa-06",
+    "690b83df7b8a9714b7479b6a": "tara-spirit-plus-beige-hatfield-pennsylvania-usa-05",
     "68fbe31ac52387fc91007e67": "cushman-other-blue-hatfield-pennsylvania-usa",
     "68fa60cbc52387fc91faf27c": "club-car-carryall-300-green-hatfield-pennsylvania-usa",
     "68f28d8ac52387fc91e43419": "ezgo-rxv-green-long-pond-pennsylvania-usa",
@@ -723,6 +748,39 @@
     "66f32abf0f4b93de4a9ed3dd": "club-car-precedent-green-hatfield-pennsylvania-usa-02"
   },
   "carts": [
+    {
+      "_id": "6b32c28e1eda50a009572a7e",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "White",
+        "seatColor": "Beige",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798559949177.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798559949182.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798559949186.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798559949189.jpg"
+      ],
+      "status": "retail"
+    },
     {
       "_id": "6b2ae80c176a6c63209037a3",
       "cartType": {
@@ -1945,6 +2003,105 @@
       "status": "retail"
     },
     {
+      "_id": "6b22f58c58da49f8331ebc8a",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "White",
+        "seatColor": "Beige",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798569088947.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798569088951.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798569088955.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1798569088958.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b22f22f58da49f8331e7e74",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "White",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798573165563.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798573165570.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798573165573.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798573165576.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b22f12158da49f8331e73b9",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 3800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "White",
+        "seatColor": "Beige",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798572228677.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798572228682.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798572228685.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798572228689.jpg"
+      ],
+      "status": "retail"
+    },
+    {
       "_id": "6b22ee5c58da49f8331e4832",
       "cartType": {
         "make": "Yamaha",
@@ -2040,6 +2197,171 @@
         "a4d87418-3001-707d-7c20-b210e0635d62-1797520817411.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1797520817415.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1797520817418.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b22eb0d58da49f8331e206a",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "White",
+        "seatColor": "Beige",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798563479923.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798563479928.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798563479931.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798563479934.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b22d90a58da49f8331cdd57",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797527384861.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797527384865.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797527384869.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797527384872.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b22d76158da49f8331caaed",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1797521372263.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1797521372268.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1797521372272.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1797521372276.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b22d47458da49f8331bd751",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797513420474.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797513420478.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797513420482.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797513420485.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b22928361ece81291f390a1",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Blue",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798050783182.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798050783186.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798050783189.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798050783192.jpg"
       ],
       "status": "retail"
     },
@@ -2341,6 +2663,39 @@
       "status": "retail"
     },
     {
+      "_id": "6b204c6a9319a47a09c30600",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2023"
+      },
+      "retailPrice": 3800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Beige",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1798567780564.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798567780569.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798567780572.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798567780575.jpg"
+      ],
+      "status": "retail"
+    },
+    {
       "_id": "6b204c5b9319a47a09c305db",
       "cartType": {
         "make": "Club Car",
@@ -2403,6 +2758,39 @@
         "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797872072742.jpg",
         "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797872072745.jpg",
         "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797872072748.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b204c419319a47a09c3059e",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2023"
+      },
+      "retailPrice": 3800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Beige",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798568009124.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798568009127.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798568009130.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1798568009134.jpg"
       ],
       "status": "retail"
     },
@@ -2502,6 +2890,72 @@
         "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797437622058.jpg",
         "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797437622061.jpg",
         "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797437622065.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b1aef4294ad1601c02b76d3",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Blue",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797023366377.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797023366381.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797023366384.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797023366387.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b1aa89a659cca6a452661db",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1797023208935.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1797023208939.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1797023208943.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1797023208946.jpg"
       ],
       "status": "retail"
     },
@@ -2704,6 +3158,39 @@
       "status": "retail"
     },
     {
+      "_id": "6b198ad56677b3e4c8459098",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1796931522820.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1796931522825.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1796931522828.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1796931522832.jpg"
+      ],
+      "status": "retail"
+    },
+    {
       "_id": "6b19465d5afd75b54604f8ba",
       "cartType": {
         "make": "Club Car",
@@ -2733,6 +3220,39 @@
         "a4d87418-3001-707d-7c20-b210e0635d62-1797098508776.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1797098508780.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1797098508783.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b1879dc5afd75b54603c469",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797005891926.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797005891930.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797005891933.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797005891937.jpg"
       ],
       "status": "retail"
     },
@@ -2803,6 +3323,39 @@
       "status": "retail"
     },
     {
+      "_id": "6b18139b032d9a067e1b3852",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797006863407.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797006863411.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797006863413.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1797006863416.jpg"
+      ],
+      "status": "retail"
+    },
+    {
       "_id": "6b144ad16dd40d73b95ca691",
       "cartType": {
         "make": "Club Car",
@@ -2832,6 +3385,39 @@
         "34888458-2071-708e-92b2-f42f58e30499-1797362150769.jpg",
         "34888458-2071-708e-92b2-f42f58e30499-1797362150773.jpg",
         "34888458-2071-708e-92b2-f42f58e30499-1797362150776.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6b1426936dd40d73b9584e2c",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Green",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797524693076.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797524693081.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797524693084.jpg",
+        "9418f448-2061-70e5-cfdc-71a7ef2691a4-1797524693088.jpg"
       ],
       "status": "retail"
     },
@@ -3067,6 +3653,39 @@
       "status": "retail"
     },
     {
+      "_id": "6b0dc0219198641a46152446",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Blue",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796143800416.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796143800420.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796143800423.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796143800426.jpg"
+      ],
+      "status": "retail"
+    },
+    {
       "_id": "6b0dc00c9198641a461523b4",
       "cartType": {
         "make": "ARIES",
@@ -3199,6 +3818,39 @@
       "status": "retail"
     },
     {
+      "_id": "6b0d81ab61f0dba1bee1bfb6",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Blue",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796237534166.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796237534170.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796237534173.jpg",
+        "a4d87418-3001-707d-7c20-b210e0635d62-1796237534177.jpg"
+      ],
+      "status": "retail"
+    },
+    {
       "_id": "6b0b002b20c722405a963044",
       "cartType": {
         "make": "EZGO",
@@ -3298,6 +3950,39 @@
       "status": "retail"
     },
     {
+      "_id": "6b010a08e823d4c33b50d61d",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Beige",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "74886418-9041-701d-a52c-644020da930a-1796333317300.jpg",
+        "74886418-9041-701d-a52c-644020da930a-1796333317305.jpg",
+        "74886418-9041-701d-a52c-644020da930a-1796333317309.jpg",
+        "74886418-9041-701d-a52c-644020da930a-1796333317312.jpg"
+      ],
+      "status": "retail"
+    },
+    {
       "_id": "6b00573ae823d4c33b49ea37",
       "cartType": {
         "make": "Club Car",
@@ -3327,6 +4012,39 @@
         "a4d87418-3001-707d-7c20-b210e0635d62-1796131152945.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1796131152949.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1796131152966.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6afc9a9fb8ce5d0f6e68337f",
+      "cartType": {
+        "make": "Club Car",
+        "model": "Tempo",
+        "year": "2020"
+      },
+      "retailPrice": 5800,
+      "isElectric": true,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "Blue",
+        "seatColor": "Black",
+        "passengers": "4 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": true
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1797445171219.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1797445171223.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1797445171227.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1797445171230.jpg"
       ],
       "status": "retail"
     },
@@ -4409,7 +5127,7 @@
         "locationDescription": ""
       },
       "title": {
-        "isStreetLegal": true
+        "isStreetLegal": false
       },
       "imageUrls": [
         "a4d87418-3001-707d-7c20-b210e0635d62-1797364647632.jpg",
@@ -8567,7 +9285,7 @@
         "locationDescription": ""
       },
       "title": {
-        "isStreetLegal": false
+        "isStreetLegal": true
       },
       "imageUrls": [
         "0468c498-c001-7022-ff80-dd0d141aa5d6-1787170307862.jpg",
@@ -11112,6 +11830,39 @@
         "a4d87418-3001-707d-7c20-b210e0635d62-1793736895110.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1793736895114.jpg",
         "a4d87418-3001-707d-7c20-b210e0635d62-1793736895117.jpg"
+      ],
+      "status": "retail"
+    },
+    {
+      "_id": "6a3411dc2932856acdebd790",
+      "cartType": {
+        "make": "Toro",
+        "model": "Other",
+        "year": "2013"
+      },
+      "retailPrice": 6000,
+      "isElectric": false,
+      "isUsed": true,
+      "cartAttributes": {
+        "cartColor": "RED",
+        "seatColor": "Black",
+        "passengers": "2 Passenger",
+        "driveTrain": "2X4",
+        "isLifted": false
+      },
+      "cartLocation": {
+        "locationId": "T1",
+        "latestStoreId": "T1",
+        "locationDescription": ""
+      },
+      "title": {
+        "isStreetLegal": false
+      },
+      "imageUrls": [
+        "34888458-2071-708e-92b2-f42f58e30499-1798555471289.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798555471294.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798555471299.jpg",
+        "34888458-2071-708e-92b2-f42f58e30499-1798555471302.jpg"
       ],
       "status": "retail"
     },
@@ -14112,39 +14863,6 @@
         "f4f8a4d8-e061-7051-43fd-f1829c4de2fc-1789834917360.jpg",
         "f4f8a4d8-e061-7051-43fd-f1829c4de2fc-1789834917363.jpg",
         "f4f8a4d8-e061-7051-43fd-f1829c4de2fc-1789834917366.jpg"
-      ],
-      "status": "retail"
-    },
-    {
-      "_id": "690b97cb7b8a9714b74837b8",
-      "cartType": {
-        "make": "Tara",
-        "model": "Spirit Plus",
-        "year": "2025"
-      },
-      "retailPrice": 9000,
-      "isElectric": true,
-      "isUsed": false,
-      "cartAttributes": {
-        "cartColor": "Beige",
-        "seatColor": "Brown",
-        "passengers": "2 Passenger",
-        "driveTrain": "2X4",
-        "isLifted": false
-      },
-      "cartLocation": {
-        "locationId": "T1",
-        "latestStoreId": "T1",
-        "locationDescription": ""
-      },
-      "title": {
-        "isStreetLegal": false
-      },
-      "imageUrls": [
-        "a4d87418-3001-707d-7c20-b210e0635d62-1792087604707.jpg",
-        "a4d87418-3001-707d-7c20-b210e0635d62-1792087604713.jpg",
-        "a4d87418-3001-707d-7c20-b210e0635d62-1792087604716.jpg",
-        "a4d87418-3001-707d-7c20-b210e0635d62-1792087604720.jpg"
       ],
       "status": "retail"
     },
